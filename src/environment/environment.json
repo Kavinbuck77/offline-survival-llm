@@ -1,0 +1,37 @@
+{
+  "forest": {
+    "primary_risks": ["hypothermia", "wild_animals"],
+    "water_strategy": "Look for flowing water. Avoid stagnant pools.",
+    "shelter_strategy": "Use fallen logs and branches. Elevate off ground."
+  },
+  "desert": {
+    "primary_risks": ["dehydration", "heatstroke"],
+    "water_strategy": "Travel at dawn or dusk. Avoid sweating.",
+    "shelter_strategy": "Dig shallow trench shelter to reduce heat."
+  },
+  "mountain": {
+    "primary_risks": ["hypothermia", "altitude_sickness", "avalanches"],
+    "water_strategy": "Melt snow if necessary. Purify all water.",
+    "shelter_strategy": "Use rock overhangs. Build snow cave in winter."
+  },
+  "arctic": {
+    "primary_risks": ["hypothermia", "frostbite"],
+    "water_strategy": "Melt ice or snow. Conserve body heat.",
+    "shelter_strategy": "Build igloo or snow shelter. Insulate well."
+  },
+  "jungle": {
+    "primary_risks": ["insect_bites", "poisonous_plants", "heatstroke"],
+    "water_strategy": "Collect rainwater. Boil stream water.",
+    "shelter_strategy": "Build elevated platform. Avoid ground moisture."
+  },
+  "ocean": {
+    "primary_risks": ["drowning", "shark_attacks"],
+    "water_strategy": "Desalinate seawater if possible. Stay hydrated.",
+    "shelter_strategy": "Build raft or use lifeboat. Signal for rescue."
+  },
+  "urban": {
+    "primary_risks": ["dehydration", "heatstroke", "crime"],
+    "water_strategy": "Find public fountains. Conserve water.",
+    "shelter_strategy": "Use abandoned buildings. Stay hidden."
+  }
+}

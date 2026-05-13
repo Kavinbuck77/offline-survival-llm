@@ -1,0 +1,20 @@
+package emergency;
+
+public enum EmergencyType {
+
+    NONE,
+    BLEEDING,
+    SNAKE_BITE,
+    BURNS,
+    FRACTURE,
+    DEHYDRATION,
+    FIRE,
+    UNCONSCIOUSNESS,
+    POISONING,
+    ANIMAL_ATTACK,
+    DROWNING,
+    LIGHTNING_STRIKE,
+    AVALANCHE,
+    FROSTBITE,
+    ALTITUDE_SICKNESS
+}

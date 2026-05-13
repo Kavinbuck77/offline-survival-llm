@@ -1,0 +1,587 @@
+[
+  {
+    "id": "water_purification",
+    "category": "water",
+    "risk_level": 6,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["water", "boil", "clean"],
+    "content": "Boiling water for 5 minutes kills bacteria, viruses, and parasites. If water is cloudy, filter through cloth first. Always bring to rolling boil. At high altitude, boil longer. Let cool before drinking."
+  },
+  {
+    "id": "solar_still",
+    "category": "water",
+    "risk_level": 5,
+    "biomes": ["desert"],
+    "temperature_tags": ["hot"],
+    "tags": ["water", "desert", "sun"],
+    "content": "Dig a hole in sunlight. Place container in center. Cover hole with plastic sheet. Place small stone in center to create drip point. Condensation collects clean water. Works slowly."
+  },
+  {
+    "id": "snake_bite",
+    "category": "medical",
+    "risk_level": 8,
+    "biomes": ["forest", "desert"],
+    "temperature_tags": ["any"],
+    "tags": ["venom", "bite", "snake", "snake_bite"],
+    "content": "Keep victim calm. Immobilize limb. Do NOT cut wound. Do NOT suck venom. Remove tight clothing. Keep bite below heart level. Seek medical help."
+  },
+  {
+    "id": "severe_bleeding",
+    "category": "medical",
+    "risk_level": 9,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["bleeding", "arterial", "severe_bleeding"],
+    "content": "Apply firm continuous pressure. Do not remove soaked cloth. Add layers. Elevate limb if safe. Apply tourniquet above wound if life-threatening."
+  },
+  {
+    "id": "minor_cut",
+    "category": "medical",
+    "risk_level": 3,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["cut", "wound", "minor_cut"],
+    "content": "Rinse with clean water. Apply light pressure. Use antiseptic if available. Cover with clean bandage. Monitor for infection."
+  },
+  {
+    "id": "burns",
+    "category": "medical",
+    "risk_level": 7,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["burn", "heat", "burns"],
+    "content": "Cool burn under clean running water 10–20 minutes. Do not apply ice. Do not break blisters. Cover loosely with sterile cloth."
+  },
+  {
+    "id": "fracture",
+    "category": "medical",
+    "risk_level": 7,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["bone", "injury", "fracture"],
+    "content": "Immobilize injured limb using splint. Do not realign bone. Secure with cloth. Check circulation below injury."
+  },
+  {
+    "id": "dehydration",
+    "category": "medical",
+    "risk_level": 6,
+    "biomes": ["desert", "forest", "urban"],
+    "temperature_tags": ["hot"],
+    "tags": ["thirst", "dry mouth", "weakness", "dehydration"],
+    "content": "Sip small amounts of clean water frequently. Rest in shade. Avoid exertion. Severe dehydration requires medical attention."
+  },
+  {
+    "id": "heatstroke",
+    "category": "medical",
+    "risk_level": 8,
+    "biomes": ["desert", "urban"],
+    "temperature_tags": ["hot"],
+    "tags": ["heat", "sun", "heatstroke"],
+    "content": "Move to shade immediately. Remove excess clothing. Cool body using wet cloth or soaked fabric. Create airflow using clothing, hat, or improvised material. Sip small amounts of water slowly if conscious."
+  },
+  {
+    "id": "hypothermia",
+    "category": "medical",
+    "risk_level": 8,
+    "biomes": ["forest", "mountain"],
+    "temperature_tags": ["cold", "freezing"],
+    "tags": ["cold", "shivering", "hypothermia"],
+    "content": "Move to dry shelter. Remove wet clothes. Warm gradually using blankets. Do not apply intense direct heat. Provide warm drinks if conscious."
+  },
+  {
+    "id": "fire_building",
+    "category": "fire",
+    "risk_level": 5,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["fire", "tinder"],
+    "content": "Use dry tinder first. Add small sticks gradually. Protect fire from wind. Keep water nearby."
+  },
+  {
+    "id": "shelter_building",
+    "category": "shelter",
+    "risk_level": 6,
+    "biomes": ["forest", "desert"],
+    "temperature_tags": ["any"],
+    "tags": ["shelter", "wind"],
+    "content": "Build shelter before nightfall. Use natural wind barriers. Insulate from ground using leaves. Lean-to structure is effective."
+  },
+  {
+    "id": "cpr_basics",
+    "category": "medical",
+    "risk_level": 9,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["unconscious", "breathing", "cpr"],
+    "content": "Begin chest compressions at 100–120 per minute. Push hard and fast in center of chest. Continue until breathing resumes."
+  },
+  {
+    "id": "unconsciousness",
+    "category": "medical",
+    "risk_level": 9,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["unresponsive", "unconsciousness"],
+    "content": "Check breathing. Place in recovery position if breathing. Keep airway clear. Do not give food or water."
+  },
+  {
+    "id": "navigation_sun",
+    "category": "navigation",
+    "risk_level": 4,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["direction", "sun"],
+    "content": "Sun rises east, sets west. At midday in northern hemisphere, sun is generally south. Use shadow stick method for accuracy."
+  },
+  {
+    "id": "navigation_stars",
+    "category": "navigation",
+    "risk_level": 4,
+    "biomes": ["any"],
+    "temperature_tags": ["night"],
+    "tags": ["direction", "stars", "north"],
+    "content": "In northern hemisphere, find Polaris (North Star) using Big Dipper. In southern hemisphere, use Southern Cross. Stars rotate around North Star."
+  },
+  {
+    "id": "navigation_moss",
+    "category": "navigation",
+    "risk_level": 5,
+    "biomes": ["forest"],
+    "temperature_tags": ["any"],
+    "tags": ["direction", "moss", "trees"],
+    "content": "Moss grows on north side of trees in northern hemisphere. Not reliable in all conditions. Use with other methods."
+  },
+  {
+    "id": "navigation_compass",
+    "category": "navigation",
+    "risk_level": 3,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["direction", "compass", "magnetic"],
+    "content": "Red needle points north. Account for magnetic declination. Keep away from metal objects."
+  },
+  {
+    "id": "food_foraging",
+    "category": "food",
+    "risk_level": 6,
+    "biomes": ["forest"],
+    "temperature_tags": ["any"],
+    "tags": ["food", "plants", "berries"],
+    "content": "Only eat plants you can positively identify. Avoid white berries. Test small amounts. Boil unknown plants."
+  },
+  {
+    "id": "food_trapping",
+    "category": "food",
+    "risk_level": 7,
+    "biomes": ["forest", "desert"],
+    "temperature_tags": ["any"],
+    "tags": ["food", "traps", "animals"],
+    "content": "Set traps away from camp. Check regularly. Use natural materials. Respect local wildlife laws."
+  },
+  {
+    "id": "food_fishing",
+    "category": "food",
+    "risk_level": 5,
+    "biomes": ["river", "lake"],
+    "temperature_tags": ["any"],
+    "tags": ["food", "fish", "water"],
+    "content": "Use line and hook from available materials. Fish in early morning or evening. Cook thoroughly."
+  },
+  {
+    "id": "signaling_fire",
+    "category": "signaling",
+    "risk_level": 4,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["signal", "smoke", "rescue"],
+    "content": "Build three fires in triangle pattern. Add green vegetation for smoke. Keep fires controlled."
+  },
+  {
+    "id": "signaling_mirror",
+    "category": "signaling",
+    "risk_level": 3,
+    "biomes": ["any"],
+    "temperature_tags": ["day"],
+    "tags": ["signal", "mirror", "sun"],
+    "content": "Use mirror or shiny object to reflect sunlight. Flash in SOS pattern: three short, three long, three short."
+  },
+  {
+    "id": "signaling_whistle",
+    "category": "signaling",
+    "risk_level": 3,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["signal", "whistle", "sound"],
+    "content": "Three short blasts for distress. Pause and repeat. Use in valleys or when visibility is low."
+  },
+  {
+    "id": "shelter_lean_to",
+    "category": "shelter",
+    "risk_level": 5,
+    "biomes": ["forest"],
+    "temperature_tags": ["any"],
+    "tags": ["shelter", "lean-to", "rain"],
+    "content": "Find sturdy branch for ridgepole. Lean smaller branches against it. Cover with leaves or bark. Face away from wind."
+  },
+  {
+    "id": "shelter_debris_hut",
+    "category": "shelter",
+    "risk_level": 6,
+    "biomes": ["forest", "desert"],
+    "temperature_tags": ["any"],
+    "tags": ["shelter", "debris", "insulation"],
+    "content": "Pile debris against windbreak. Crawl inside. Insulates well. Leave air space at entrance."
+  },
+  {
+    "id": "shelter_snow_cave",
+    "category": "shelter",
+    "risk_level": 7,
+    "biomes": ["mountain"],
+    "temperature_tags": ["cold"],
+    "tags": ["shelter", "snow", "cave"],
+    "content": "Dig into snowdrift. Create air vent. Snow insulates well. Dangerous if snow unstable."
+  },
+  {
+    "id": "fire_tinder",
+    "category": "fire",
+    "risk_level": 4,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["fire", "tinder", "dry"],
+    "content": "Use dry grass, bark, or cotton. Keep tinder dry. Start small and build up."
+  },
+  {
+    "id": "fire_flint",
+    "category": "fire",
+    "risk_level": 5,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["fire", "flint", "steel"],
+    "content": "Strike flint against steel. Catch sparks in tinder. Requires practice. Use magnesium bar if available."
+  },
+  {
+    "id": "fire_bow_drill",
+    "category": "fire",
+    "risk_level": 6,
+    "biomes": ["forest"],
+    "temperature_tags": ["any"],
+    "tags": ["fire", "friction", "wood"],
+    "content": "Use bow to spin spindle on fireboard. Requires dry wood and patience. Practice technique."
+  },
+  {
+    "id": "water_rain_collection",
+    "category": "water",
+    "risk_level": 4,
+    "biomes": ["any"],
+    "temperature_tags": ["rain"],
+    "tags": ["water", "rain", "collection"],
+    "content": "Use tarp or large leaves as funnel. Collect in clean container. Filter if possible."
+  },
+  {
+    "id": "water_dew_collection",
+    "category": "water",
+    "risk_level": 5,
+    "biomes": ["grassland"],
+    "temperature_tags": ["morning"],
+    "tags": ["water", "dew", "grass"],
+    "content": "Tie cloth around ankles. Walk through tall grass at dawn. Wring out collected dew."
+  },
+  {
+    "id": "water_transpiration",
+    "category": "water",
+    "risk_level": 6,
+    "biomes": ["desert"],
+    "temperature_tags": ["any"],
+    "tags": ["water", "plants", "bag"],
+    "content": "Place leafy branch in plastic bag. Tie bag around branch. Water vapor condenses on inside."
+  },
+  {
+    "id": "frostbite",
+    "category": "medical",
+    "risk_level": 7,
+    "biomes": ["mountain", "arctic"],
+    "temperature_tags": ["cold"],
+    "tags": ["cold", "skin", "frostbite"],
+    "content": "Warm affected area gradually. Do not rub. Use body heat. Seek medical attention."
+  },
+  {
+    "id": "altitude_sickness",
+    "category": "medical",
+    "risk_level": 6,
+    "biomes": ["mountain"],
+    "temperature_tags": ["any"],
+    "tags": ["altitude", "headache", "nausea"],
+    "content": "Descend if possible. Rest and acclimate. Stay hydrated. Symptoms: headache, nausea, fatigue."
+  },
+  {
+    "id": "insect_bites",
+    "category": "medical",
+    "risk_level": 4,
+    "biomes": ["forest", "jungle"],
+    "temperature_tags": ["warm"],
+    "tags": ["insects", "bite", "itch"],
+    "content": "Clean area. Apply cold compress. Avoid scratching. Watch for allergic reactions."
+  },
+  {
+    "id": "animal_attack",
+    "category": "medical",
+    "risk_level": 8,
+    "biomes": ["forest", "desert"],
+    "temperature_tags": ["any"],
+    "tags": ["animal", "attack", "wound"],
+    "content": "Clean wound thoroughly. Apply pressure. Seek medical help. Prevent infection."
+  },
+  {
+    "id": "poisonous_plants",
+    "category": "medical",
+    "risk_level": 7,
+    "biomes": ["forest"],
+    "temperature_tags": ["any"],
+    "tags": ["plants", "poison", "rash"],
+    "content": "Wash affected area. Avoid touching face. Identify plant if possible. Seek medical advice."
+  },
+  {
+    "id": "drowning",
+    "category": "medical",
+    "risk_level": 9,
+    "biomes": ["water"],
+    "temperature_tags": ["any"],
+    "tags": ["water", "drowning", "rescue"],
+    "content": "Remove from water safely. Check breathing. Begin CPR if needed. Keep warm."
+  },
+  {
+    "id": "lightning_strike",
+    "category": "medical",
+    "risk_level": 8,
+    "biomes": ["any"],
+    "temperature_tags": ["storm"],
+    "tags": ["lightning", "burn", "shock"],
+    "content": "Check for burns and fractures. Monitor for cardiac arrest. Seek immediate medical help."
+  },
+  {
+    "id": "avalanche_survival",
+    "category": "medical",
+    "risk_level": 9,
+    "biomes": ["mountain"],
+    "temperature_tags": ["cold"],
+    "tags": ["avalanche", "buried", "air"],
+    "content": "Create air pocket. Spit to determine up/down. Conserve energy. Wait for rescue."
+  },
+  {
+    "id": "bear_encounter",
+    "category": "wildlife",
+    "risk_level": 7,
+    "biomes": ["forest", "mountain"],
+    "temperature_tags": ["any"],
+    "tags": ["bear", "wildlife", "encounter"],
+    "content": "Back away slowly. Make noise. Do not run. Play dead if charged."
+  },
+  {
+    "id": "snake_encounter",
+    "category": "wildlife",
+    "risk_level": 6,
+    "biomes": ["desert", "forest"],
+    "temperature_tags": ["warm"],
+    "tags": ["snake", "wildlife", "bite"],
+    "content": "Freeze and back away. Do not approach. Wear boots. Shake out sleeping bags."
+  },
+  {
+    "id": "shark_encounter",
+    "category": "wildlife",
+    "risk_level": 8,
+    "biomes": ["ocean"],
+    "temperature_tags": ["any"],
+    "tags": ["shark", "ocean", "attack"],
+    "content": "Stay calm. Maintain eye contact. Back away slowly. Punch snout if attacked."
+  },
+  {
+    "id": "rope_rescue",
+    "category": "rescue",
+    "risk_level": 7,
+    "biomes": ["cliff", "mountain"],
+    "temperature_tags": ["any"],
+    "tags": ["rope", "rescue", "climb"],
+    "content": "Use proper knots. Test anchor points. Communicate clearly. Never tie around waist."
+  },
+  {
+    "id": "helicopter_rescue",
+    "category": "rescue",
+    "risk_level": 5,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["helicopter", "rescue", "signal"],
+    "content": "Clear landing area. Signal with arms. Approach from front. Secure loose items."
+  },
+  {
+    "id": "lost_person_protocol",
+    "category": "rescue",
+    "risk_level": 6,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["lost", "search", "stay"],
+    "content": "Stay put if lost. Build signal fire. Conserve energy. Wait for rescue."
+  },
+  {
+    "id": "food_foraging_basics",
+    "category": "food",
+    "risk_level": 5,
+    "biomes": ["forest", "jungle"],
+    "temperature_tags": ["any"],
+    "tags": ["food", "forage", "berries", "plants"],
+    "content": "Only eat plants you can positively identify. Avoid white or milky sap. Test a small amount first. Boil unknown foods if possible."
+  },
+  {
+    "id": "hunger_management",
+    "category": "food",
+    "risk_level": 4,
+    "biomes": ["any"],
+    "temperature_tags": ["any"],
+    "tags": ["hunger", "food", "eat", "energy"],
+    "content": "Eat small high-energy bites. Conserve energy by resting. Prioritize water over food if dehydrated."
+  },
+  {
+    "id": "water_conservation",
+    "category": "water",
+    "risk_level": 5,
+    "biomes": ["desert", "forest", "urban"],
+    "temperature_tags": ["hot", "any"],
+    "tags": ["water", "conserve", "drink", "ration"],
+    "content": "Ration water carefully. Drink small sips. Avoid sweating and strenuous activity. Use shade to stay cool."
+  },
+  {
+    "id": "silent_movement",
+    "category": "navigation",
+    "risk_level": 5,
+    "biomes": ["forest", "jungle", "mountain"],
+    "temperature_tags": ["any"],
+    "tags": ["movement", "quiet", "avoid", "noise"],
+    "content": "Move slowly and avoid stepping on dry leaves. Keep low profile. Use soft terrain and avoid loud equipment noise."
+  },
+  {
+    "id": "CRAFTING_KNIFE",
+    "category": "crafting",
+    "tags": ["knife", "craft", "tool", "sharp", "blade"],
+    "content": "Craft a basic knife from stone and wood. Find a sharp flint or obsidian rock. Use another rock as a hammer to strike flakes off the flint, shaping a sharp edge. Bind the blade to a wooden handle with vines or cord. Test sharpness on wood before use. Always handle carefully to avoid cuts."
+  },
+  {
+    "id": "CRAFTING_SPEAR",
+    "category": "crafting",
+    "tags": ["spear", "craft", "weapon", "hunt", "fish"],
+    "content": "Craft a spear for hunting or fishing. Find a straight branch 6-8 feet long. Sharpen one end with a knife or rock. Harden the tip in fire for 10 minutes. Attach a stone point with vines if available. Use for thrusting at fish in shallow water or small game."
+  },
+  {
+    "id": "CRAFTING_BOW",
+    "category": "crafting",
+    "tags": ["bow", "craft", "weapon", "hunt", "arrow"],
+    "content": "Craft a simple bow and arrows. Select flexible wood for the bow stave. Carve notches at both ends. String with strong vine or cord. For arrows, use straight sticks with sharpened ends. Fletch with feathers or leaves. Practice aiming before hunting."
+  },
+  {
+    "id": "CRAFTING_TRAP",
+    "category": "crafting",
+    "tags": ["trap", "craft", "hunt", "snare", "food"],
+    "content": "Build a simple snare trap. Use strong cord or vine. Create a loop that tightens when pulled. Attach to a bent sapling. Bait with food scraps. Check regularly. Use for small game like rabbits."
+  },
+  {
+    "id": "CRAFTING_RAFT",
+    "category": "crafting",
+    "tags": ["raft", "craft", "water", "boat", "float", "river"],
+    "content": "Build a simple raft from logs, branches, and vines. Select buoyant logs and align them side by side. Lash them tightly with vines or rope. Add cross supports for stability. Use broad leaves or bark to help keep the raft together. Launch carefully in calm water and move slowly."
+  },
+  {
+    "id": "CRAFTING_CONTAINER",
+    "category": "crafting",
+    "tags": ["container", "craft", "storage", "water", "food"],
+    "content": "Craft a container from bark or leaves. Peel bark from birch or similar tree. Fold into a cone shape and sew edges with vines. Seal with resin if available. Use for carrying water or berries."
+  },
+  {
+    "id": "CRAFTING_ROPE",
+    "category": "crafting",
+    "tags": ["rope", "craft", "cord", "vine", "bind"],
+    "content": "Make rope from vines or bark fibers. Gather long vines. Strip bark and twist fibers together. Braid three strands for strength. Use for binding, climbing, or traps."
+  },
+  {
+    "id": "CRAFTING_FIRE_STARTER",
+    "category": "crafting",
+    "tags": ["fire", "craft", "starter", "friction", "drill"],
+    "content": "Craft a fire drill. Find dry soft wood for the base. Carve a notch. Use a harder stick as the drill. Spin rapidly with bow string. Catch sparks in tinder. Blow gently to ignite."
+  },
+  {
+    "id": "CRAFTING_SHELTER_FRAME",
+    "category": "crafting",
+    "tags": ["shelter", "craft", "frame", "lean-to", "structure"],
+    "content": "Build a shelter frame. Find Y-shaped branches for supports. Lay a ridge pole across. Add rafters at an angle. Cover with leaves, bark, or tarp. Ensure waterproof and windproof."
+  },
+  {
+    "id": "CRAFTING_WATER_FILTER",
+    "category": "crafting",
+    "tags": ["water", "craft", "filter", "purify", "cloth"],
+    "content": "Make a water filter. Layer sand, charcoal, and cloth in a container. Pour water through slowly. Charcoal removes impurities. Use multiple layers for better filtration."
+  },
+  {
+    "id": "CRAFTING_SIGNAL_MIRROR",
+    "category": "crafting",
+    "tags": ["signal", "craft", "mirror", "rescue", "reflect"],
+    "content": "Craft a signal mirror. Polish a piece of metal or CD with sand. Aim reflection at aircraft or distant observers. Flash in SOS pattern: three short, three long, three short."
+  },
+  {
+    "id": "CRAFTING_FIRST_AID_KIT",
+    "category": "crafting",
+    "tags": ["medical", "craft", "aid", "bandage", "herbal"],
+    "content": "Assemble a basic first aid kit. Use clean cloth for bandages. Gather plantain leaves for poultices. Make splints from sticks and vines. Include antiseptic herbs if available."
+  },
+  {
+    "id": "CRAFTING_FISHING_HOOK",
+    "category": "crafting",
+    "tags": ["fish", "craft", "hook", "bait", "food"],
+    "content": "Craft a fishing hook. Sharpen a thorn or bone. Attach to line with vine. Use worms or insects as bait. Fish in calm waters near shore."
+  },
+  {
+    "id": "CRAFTING_COOKING_POT",
+    "category": "crafting",
+    "tags": ["cooking", "craft", "pot", "food", "heat"],
+    "content": "Make a cooking pot from clay. Mix clay with water. Shape into a pot with a flat bottom. Fire in a hot fire for 1-2 hours. Use for boiling water or cooking food."
+  },
+  {
+    "id": "CRAFTING_BACKPACK",
+    "category": "crafting",
+    "tags": ["backpack", "craft", "carry", "storage", "travel"],
+    "content": "Craft a simple backpack. Use large leaves or bark. Sew or tie into a pouch. Add shoulder straps from vines. Use for carrying food, water, or tools."
+  },
+  {
+    "id": "CRAFTING_COMPASS",
+    "category": "crafting",
+    "tags": ["navigation", "craft", "compass", "direction", "needle"],
+    "content": "Make an improvised compass. Magnetize a needle by stroking with silk or hair. Float on a leaf in water. North-seeking pole points north. Calibrate with known landmarks."
+  },
+  {
+    "id": "CRAFTING_WATER_STILL",
+    "category": "crafting",
+    "tags": ["water", "craft", "still", "distill", "purify"],
+    "content": "Build a solar still. Dig a hole and place a container in the center. Cover with plastic or large leaves. Place rocks around edges. Condensation collects in container as drinking water."
+  },
+  {
+    "id": "CRAFTING_SLINGSHOT",
+    "category": "crafting",
+    "tags": ["weapon", "craft", "slingshot", "hunt", "ammo"],
+    "content": "Craft a slingshot. Find a Y-shaped branch. Attach rubber bands or vines as elastic. Use for leather pouch. Launch small stones at small game or birds."
+  },
+  {
+    "id": "CRAFTING_BASKET",
+    "category": "crafting",
+    "tags": ["basket", "craft", "weave", "storage", "carry"],
+    "content": "Weave a basket from reeds or vines. Gather flexible materials. Weave in a circular pattern starting from the bottom. Use for collecting berries or carrying items."
+  },
+  {
+    "id": "CRAFTING_AXE",
+    "category": "crafting",
+    "tags": ["axe", "craft", "tool", "chop", "wood"],
+    "content": "Craft a stone axe. Find a large flint rock. Shape into a blade by chipping. Bind to a wooden handle with vines. Use for chopping wood or clearing paths."
+  },
+  {
+    "id": "CRAFTING_TARP",
+    "category": "crafting",
+    "tags": ["tarp", "craft", "cover", "rain", "shelter"],
+    "content": "Make a tarp from large leaves. Gather broad leaves like banana or palm. Overlap and tie with vines. Use as rain cover or ground sheet for shelter."
+  }
+]

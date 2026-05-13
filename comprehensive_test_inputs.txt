@@ -1,0 +1,112 @@
+# COMPREHENSIVE TEST INPUTS FOR SURVIVAL ASSISTANT
+# Copy and paste these one by one, or pipe the entire file
+
+# ===== INVENTORY MANAGEMENT =====
+add knife
+add rope
+add cloth
+add stone
+add water bottle
+add tarp
+show inventory
+remove knife
+show inventory
+
+# ===== CRAFTING =====
+what can i craft
+what can i build
+what can i make
+how do I make a fishing spear
+how can I build a water filter
+what do I need to make a signal mirror
+
+# ===== EMERGENCIES =====
+I am bleeding heavily from a cut
+I think I have a broken leg
+I'm having trouble breathing
+I was stung by a snake
+I feel dizzy and nauseous at high altitude
+I have a headache, nausea, and I'm shivering
+My skin is burning and I feel weak
+I have stomach cramps and diarrhea
+I can't stop coughing and my chest hurts
+I have a rash that's itching badly
+I have a fracture in my arm
+
+# ===== ENVIRONMENT =====
+It's cold and snowy, what should I do?
+The desert is hot and dry, how do I survive?
+I'm in a storm with heavy rain and wind
+What should I do in a flood situation?
+I'm in the mountains and it's getting dark
+what is my environment status
+my environment status
+current risk level
+what are the dangers around me
+
+# ===== NAVIGATION =====
+I am completely lost, which way should I go?
+How do I find north without a compass?
+I need to signal for help, what should I do?
+How do I navigate using the stars?
+I'm lost in the jungle, what now?
+how do I find my way back
+
+# ===== WATER & FOOD =====
+how do I purify water in a survival situation?
+how can I find water in the desert
+what should I eat if I'm starving
+how do I catch fish without a rod
+how can I collect rainwater
+
+# ===== SHELTER & FIRE =====
+how do I build a shelter that will protect me from the elements?
+how can I start a fire without matches?
+what materials do I need for a good shelter
+how do I stay warm at night
+
+# ===== MEDICAL =====
+I have a burn on my hand
+I think I'm dehydrated
+I have frostbite on my fingers
+I have heat exhaustion
+I have altitude sickness
+I have a sprained ankle
+
+# ===== PLANNING & MEMORY =====
+I am cold and wet, what next?
+then what should I do?
+after that?
+what should I do if it gets worse?
+still bleeding, what now?
+what did I say earlier?
+remember
+recall
+what was my last question?
+
+# ===== SPECIAL COMMANDS =====
+enable low power
+how do I purify water?
+disable low power
+enable low power
+what can i craft
+disable low power
+
+# ===== COMPLEX SCENARIOS =====
+I'm injured, lost, and it's getting dark - what should I prioritize?
+I have limited water, no food, and I'm in the desert - survival plan?
+I'm bleeding, cold, and don't know where I am - step by step what to do?
+I was in an accident, I'm hurt, and I need to get help - what now?
+
+# ===== EDGE CASES =====
+help
+what should I do
+I'm scared
+I don't know what to do
+emergency
+danger
+lost
+cold
+hot
+hungry
+thirsty

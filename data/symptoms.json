@@ -1,0 +1,225 @@
+{
+  "shivering": {
+    "conditions": ["hypothermia"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.3,
+    "environment_amplifiers": ["cold", "rain", "night"]
+  },
+
+  "confusion": {
+    "conditions": ["hypothermia", "heatstroke", "dehydration"],
+    "severity_weight": 3,
+    "risk_multiplier": 1.5
+  },
+
+  "confused": {
+    "conditions": ["hypothermia", "heatstroke", "dehydration"],
+    "severity_weight": 3,
+    "risk_multiplier": 1.5
+  },
+
+  "dizziness": {
+    "conditions": ["dehydration", "heatstroke"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+
+  "dizzy": {
+    "conditions": ["dehydration", "heatstroke"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+
+  "thirst": {
+    "conditions": ["dehydration"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+
+  "weakness": {
+    "conditions": ["dehydration", "hypothermia"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+
+  "weak": {
+    "conditions": ["dehydration", "hypothermia"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+
+  "bleeding": {
+    "conditions": ["severe_bleeding"],
+    "severity_weight": 4,
+    "risk_multiplier": 1.8
+  },
+
+  "bleed": {
+    "conditions": ["severe_bleeding"],
+    "severity_weight": 4,
+    "risk_multiplier": 1.8
+  },
+
+  "blood": {
+    "conditions": ["severe_bleeding"],
+    "severity_weight": 4,
+    "risk_multiplier": 1.8
+  },
+
+  "cut": {
+    "conditions": ["minor_cut"],
+    "severity_weight": 4,
+    "risk_multiplier": 1.2
+  },
+
+  "wound": {
+    "conditions": ["minor_cut"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+  "pain": {
+    "conditions": ["minor_cut", "fracture", "burns"],
+    "severity_weight": 3,
+    "risk_multiplier": 1.3
+  },
+  "burn": {
+    "conditions": ["burns"],
+    "severity_weight": 4,
+    "risk_multiplier": 1.5
+  },
+  "blister": {
+    "conditions": ["burns", "frostbite"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+  "swelling": {
+    "conditions": ["fracture", "snake_bite", "insect_bites"],
+    "severity_weight": 3,
+    "risk_multiplier": 1.4
+  },
+  "fracture": {
+    "conditions": ["fracture"],
+    "severity_weight": 5,
+    "risk_multiplier": 1.8
+  },
+  "broken": {
+    "conditions": ["fracture"],
+    "severity_weight": 5,
+    "risk_multiplier": 1.8
+  },
+  "bone": {
+    "conditions": ["fracture"],
+    "severity_weight": 4,
+    "risk_multiplier": 1.6
+  },
+  "nausea": {
+    "conditions": ["altitude_sickness", "dehydration"],
+    "severity_weight": 3,
+    "risk_multiplier": 1.3
+  },
+  "headache": {
+    "conditions": ["altitude_sickness", "dehydration", "heatstroke"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+  "fatigue": {
+    "conditions": ["dehydration", "hypothermia"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+  "tired": {
+    "conditions": ["dehydration", "hypothermia"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+  "rash": {
+    "conditions": ["poisonous_plants", "insect_bites"],
+    "severity_weight": 3,
+    "risk_multiplier": 1.3
+  },
+  "itch": {
+    "conditions": ["insect_bites", "poisonous_plants"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.1
+  },
+  "itchy": {
+    "conditions": ["insect_bites", "poisonous_plants"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.1
+  },
+  "cough": {
+    "conditions": ["hypothermia"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+  "coughing": {
+    "conditions": ["hypothermia"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+  "fever": {
+    "conditions": ["heatstroke"],
+    "severity_weight": 4,
+    "risk_multiplier": 1.5
+  },
+  "hot": {
+    "conditions": ["heatstroke"],
+    "severity_weight": 3,
+    "risk_multiplier": 1.3
+  },
+  "cold": {
+    "conditions": ["hypothermia"],
+    "severity_weight": 3,
+    "risk_multiplier": 1.3
+  },
+  "numb": {
+    "conditions": ["frostbite", "hypothermia"],
+    "severity_weight": 4,
+    "risk_multiplier": 1.5
+  },
+  "numbness": {
+    "conditions": ["frostbite", "hypothermia"],
+    "severity_weight": 4,
+    "risk_multiplier": 1.5
+  },
+  "blurred": {
+    "conditions": ["dehydration"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+  "vision": {
+    "conditions": ["dehydration"],
+    "severity_weight": 2,
+    "risk_multiplier": 1.2
+  },
+  "unconscious": {
+    "conditions": ["unconsciousness"],
+    "severity_weight": 5,
+    "risk_multiplier": 2.0
+  },
+  "breathing": {
+    "conditions": ["unconsciousness", "drowning"],
+    "severity_weight": 5,
+    "risk_multiplier": 2.0
+  },
+  "breathe": {
+    "conditions": ["unconsciousness", "drowning"],
+    "severity_weight": 5,
+    "risk_multiplier": 2.0
+  },
+  "shock": {
+    "conditions": ["severe_bleeding", "lightning_strike"],
+    "severity_weight": 4,
+    "risk_multiplier": 1.8
+  },
+  "seizure": {
+    "conditions": ["lightning_strike"],
+    "severity_weight": 5,
+    "risk_multiplier": 2.0
+  },
+  "convulsion": {
+    "conditions": ["lightning_strike"],
+    "severity_weight": 5,
+    "risk_multiplier": 2.0
+  }
+}

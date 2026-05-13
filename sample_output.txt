@@ -1,0 +1,22 @@
+You: AI: No craftable survival tools with current inventory.
+You: AI: No recent events recorded.
+You: AI: ? PRIORITY SURVIVAL ACTIONS
+
+1. Lie flat, keep warm, seek immediate help
+2. Monitor symptoms and condition changes
+
+?? DETECTED RISKS:
+- SHOCK RISK: 50.0
+- BLEEDING SEVERITY: 5.0
+
+Stay focused on priorities. Adapt as conditions change.
+You: AI: ?? SURVIVAL PLAN
+
+1. Note: You recently reported: what next.
+2. First: Secure safe water and shelter.
+3. Next: Create a signal and keep your body warm or cool.
+4. Then: Monitor your symptoms and conserve energy.
+
+Use this as a prioritized guide and update it as conditions change.
+You: AI: Inventory is empty.
+You: 

@@ -1,0 +1,22 @@
+add rope
+add cloth
+add stone
+add knife
+show inventory
+what can i craft
+I am bleeding and dizzy
+what next
+still bleeding
+what did i say
+It's cold and snowy in the mountain at night
+what is my environment status
+I am lost, which way is north
+how do I purify water
+how do I build a shelter
+how do I make a signal mirror
+remember
+recall
+enable low power
+what can i craft
+disable low power
+show inventory

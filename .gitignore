@@ -1,0 +1,20 @@
+# Java compiled files
+*.class
+
+# Build folders
+bin/
+out/
+build/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# AI model files
+*.gguf
+models/
+
+# Temp files
+temp/

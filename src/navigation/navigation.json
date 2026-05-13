@@ -1,0 +1,20 @@
+{
+  "directions": {
+    "north": "Polaris (North Star) in Big Dipper",
+    "south": "Southern Cross constellation",
+    "east": "Sunrise direction",
+    "west": "Sunset direction"
+  },
+  "methods": {
+    "shadow_stick": "Place stick vertically. Mark shadow tip. Wait 15 minutes. Mark new shadow. First mark is west.",
+    "hand_holding": "Point index finger at sun. Pinky points south in northern hemisphere.",
+    "watch_method": "Point hour hand at sun. South is halfway between hour hand and 12.",
+    "moss_method": "Moss grows on north side of trees (northern hemisphere)."
+  },
+  "tips": {
+    "pace_count": "Count steps to estimate distance. 1000 steps ≈ 0.5 miles.",
+    "landmarks": "Note distinctive features: rocks, trees, streams.",
+    "backtracking": "Mark trail with blazes or cairns.",
+    "group_rule": "Never split up. Stay together."
+  }
+}
